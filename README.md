@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Номер команды | | | |
 | Студент 1 |Бахыт Алдияр Маратович |aldeka1 |Алдияр Бахыт |
-| Студент 2 | | | |
+| Студент 2 |Половицын Даниил Анатольевич |vodka077110 |Даниил половицын |
 
 ## Файл Figma команды
 
@@ -16,7 +16,7 @@
 
 ```
 вставьте ссылку сюда
-https://www.figma.com/design/zga4LpqqztYryEs4C4Hn3G/Untitled?node-id=0-1&t=92OOntk98Niyv1Oo-1
+https://www.figma.com/design/tmImpRkZhH9AcDFUYg3LSe/Untitled?node-id=21-5&t=cued5PBOhlvkukn4-1
 ```
 
 ## Условие
